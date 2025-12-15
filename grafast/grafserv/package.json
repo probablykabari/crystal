@@ -18,6 +18,10 @@
       "types": "./dist/servers/node/index.d.ts",
       "default": "./dist/servers/node/index.js"
     },
+    "./next": {
+      "types": "./dist/servers/next/index.d.ts",
+      "default": "./dist/servers/next/index.js"
+    },
     "./express/v4": {
       "types": "./dist/servers/express/v4/index.d.ts",
       "default": "./dist/servers/express/v4/index.js"
@@ -113,6 +117,7 @@
     "graphql": "^16.9.0",
     "h3": "^1.13.0",
     "hono": "^4.6.15",
+    "next": "> 16",
     "ws": "^8.12.1"
   },
   "peerDependenciesMeta": {
@@ -126,6 +131,9 @@
       "optional": true
     },
     "hono": {
+      "optional": true
+    },
+    "next": {
       "optional": true
     },
     "ws": {
@@ -155,6 +163,7 @@
     "jest-serializer-graphql-schema": "workspace:^",
     "koa": "^3.0.3",
     "koa-bodyparser": "^4.4.1",
+    "next": "^16.0.8",
     "nodemon": "^3.1.11",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3",
